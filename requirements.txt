@@ -1,0 +1,8 @@
+discord.py
+requests
+
+import os
+
+TOKEN = os.getenv("MTUyOTUyMDgzMjYIMTQ2MDc1MA.GaLxY6.28S1SwmTmYOYM5RMXhOwnKfX3jTpsYINmwXUHo")
+
+client.run(TOKEN)
