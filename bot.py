@@ -7,7 +7,7 @@ client = discord.Client(intents=intents)
 async def on_ready():
     print(f'Connecté en tant que {client.user}')
 
-client.run(os.environnement["DISCORD_TOKEN"])
+client.run(os.environ["DISCORD_TOKEN"])
 
 
 
